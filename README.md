@@ -1,5 +1,7 @@
 # MaxEnt Species Distribution Modeling Project
 
+**DISCLAIMER:** All `.exe` and `.jar` files included in this repository are open-source software developed and distributed by their respective authors. We do not claim ownership, authorship, or credit for the development of these tools. These programs are redistributed solely for the convenience of users seeking to reproduce the methodologies described in this repository. All original authorship, licensing, and copyright rights remain with their respective owners. Please refer to the original projects and their associated licenses for additional information (ENMTools and MaxEnt).
+
 ## Overview
 
 A mixed Python + R toolkit for preparing environmental raster layers and
